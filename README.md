@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hello there 👋
 
-<!--
-**CaduR/CaduR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#### Full-Stack Developer based in Brazil.
 
-Here are some ideas to get you started:
+Full-Stack Developer at **Trade Marketing Force**.<br>
+Graduated in Systems Analysis and Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,javascript,php,html,css,docker,git,github,mysql" />
+</p>
+
+- 💻 Working with web development, business applications and SQL reports.
+- 🧩 Previous experience with ERP implementation and user training at TOTVS.
+- 🤖 Interested in automation, artificial intelligence and software engineering.
+- 💬 Let's connect on [LinkedIn](https://www.linkedin.com/in/carloser/).
